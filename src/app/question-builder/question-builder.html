@@ -1,0 +1,43 @@
+<div class="question-shell">
+  <header class="question-header">
+    <div>
+      <h2>Add MCQ Questions</h2>
+      <p>Build questions for your test and choose the correct option.</p>
+    </div>
+  </header>
+
+  <section class="question-form">
+    <label>
+      Question
+      <textarea [(ngModel)]="questionText" name="questionText" placeholder="Type question here"></textarea>
+    </label>
+
+    <div class="options-row" *ngFor="let option of options; let i = index">
+      <label>
+        Option {{ i + 1 }}
+        <input type="text" [(ngModel)]="options[i]" name="option{{i}}" placeholder="Type option here" />
+      </label>
+      <label class="correct-radio">
+        <input type="radio" [(ngModel)]="correctIndex" name="correctOption" [value]="i" /> Correct
+      </label>
+    </div>
+
+    <div class="form-actions">
+      <button type="button" class="secondary" (click)="addQuestion()">Add Question</button>
+      <button type="button" class="primary" (click)="goToPreview()">Preview</button>
+    </div>
+  </section>
+
+  <section class="question-list" *ngIf="questions.length">
+    <h3>Questions Added</h3>
+    <div *ngFor="let question of questions; let idx = index" class="question-card">
+      <div class="question-label">Question {{ idx + 1 }}</div>
+      <p>{{ question.questionText }}</p>
+      <ul>
+        <li *ngFor="let option of question.options; let optIdx = index">
+          <strong *ngIf="optIdx === question.correctIndex">✔</strong> {{ option.text || 'Option text' }}
+        </li>
+      </ul>
+    </div>
+  </section>
+</div>

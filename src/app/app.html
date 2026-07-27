@@ -1,15 +1,83 @@
-<div class="container">
-  <h1>Welcome to Our Application</h1>
-  <p>This is the main page of our app. Use the navigation menu to explore different features.</p>
-  
-  <nav>
-    <ul>
-      <li><a href="/home">Home</a></li>
-      <li><a href="/about">About</a></li>
-      <li><a href="/contact">Contact</a></li>
-    </ul>
-  </nav>
+<div class="page-shell">
+  <section class="hero-panel">
+    <div class="hero-art">
+      <svg viewBox="0 0 710 594" aria-hidden="true">
+        <defs>
+          <linearGradient id="deskGradient" x1="0" x2="1" y1="0" y2="1">
+            <stop offset="0%" stop-color="#e9effe" />
+            <stop offset="100%" stop-color="#f7f8ff" />
+          </linearGradient>
+          <linearGradient id="bgGradient" x1="0" x2="0" y1="0" y2="1">
+            <stop offset="0%" stop-color="#ffffff" />
+            <stop offset="100%" stop-color="#eef3ff" />
+          </linearGradient>
+        </defs>
 
-  <footer>
-    <p>&copy; 2026 Our Application. All rights reserved.</p>
-  </footer>
+        <rect x="0" y="0" width="710" height="594" fill="url(#bgGradient)" />
+        <rect x="82" y="374" width="548" height="48" rx="24" fill="#d8e0ff" />
+        <path d="M112 380h484v18H112z" fill="#c6d3fc" />
+        <path d="M120 278h470v80H120z" fill="#fff" stroke="#d7e0ff" stroke-width="2" />
+        <path d="M148 274h414v16H148z" fill="#d7e0ff" />
+        <path d="M158 146h394v156H158z" fill="#f6f9ff" stroke="#d7e0ff" stroke-width="2" />
+        <path d="M190 133h330v27H190z" fill="#d7e0ff" />
+        <path d="M322 178h96v60h-96z" fill="#eef3ff" />
+        <path d="M290 220h130v12H290z" fill="#d7e0ff" />
+        <path d="M250 266h210v14H250z" fill="#dde6ff" />
+        <path d="M270 292h170v16H270z" fill="#b3c1ff" />
+        <path d="M112 420h548v22H112z" fill="#aebefa" />
+        <path d="M165 352h380v35H165z" fill="#edf2ff" />
+        <circle cx="185" cy="102" r="44" fill="#cfe0ff" />
+        <circle cx="186" cy="102" r="34" fill="#fff" />
+        <circle cx="171" cy="94" r="5" fill="#1e2a59" />
+        <circle cx="200" cy="94" r="5" fill="#1e2a59" />
+        <path d="M180 112c3 12 18 12 21 0" stroke="#1e2a59" stroke-width="4" fill="none" stroke-linecap="round" />
+        <path d="M193 146c-28 0-24 32-24 32s-8 24 4 40 26 20 34 20 24-8 34-20 4-40 4-40 4-32-24-32z" fill="#f6f9ff" stroke="#d7e0ff" stroke-width="2" />
+        <path d="M166 155c20-12 100-16 130 1" stroke="#bdc8ff" stroke-width="18" stroke-linecap="round" />
+        <path d="M232 181c0 20 12 36 16 36s16-16 16-36" stroke="#1e2a59" stroke-width="3" fill="none" />
+        <path d="M212 228c10 24 46 24 56 0" stroke="#1e2a59" stroke-width="4" fill="none" stroke-linecap="round" />
+        <rect x="120" y="403" width="470" height="24" rx="12" fill="#bcc7ff" />
+        <circle cx="154" cy="391" r="10" fill="#cfe0ff" />
+        <circle cx="210" cy="391" r="10" fill="#cfe0ff" />
+        <circle cx="266" cy="391" r="10" fill="#cfe0ff" />
+        <g fill="#94a6ff">
+          <path d="M118 225l14-20 14 12-6 25-22-17z" />
+          <path d="M570 225l14-20 14 12-6 25-22-17z" />
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <section class="login-panel">
+    <div class="login-card">
+      <div class="brand-row">
+        <div class="logo-mark">
+          <span class="logo-dot"></span>
+          <span class="logo-wave"></span>
+        </div>
+        <div class="brand-text">
+          <strong>Prep</strong><span>Route</span>
+        </div>
+      </div>
+
+      <h1>Login</h1>
+      <p class="subtitle">Use your company provided Login credentials</p>
+
+      <form class="login-form">
+        <label>
+          <span>User ID</span>
+          <input type="text" placeholder="Enter User ID" autocomplete="username" />
+        </label>
+        <label>
+          <span>Password</span>
+          <input type="password" placeholder="Enter Password" autocomplete="current-password" />
+        </label>
+
+        <div class="form-footer">
+          <a href="#">Forgot password?</a>
+        </div>
+
+        <button type="button" class="login-button">Login</button>
+      </form>
+    </div>
+  </section>
+</div>

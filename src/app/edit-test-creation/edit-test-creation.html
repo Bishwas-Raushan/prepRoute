@@ -1,0 +1,87 @@
+<div class="edit-shell">
+  <div class="modal-card">
+    <header class="modal-header">
+      <div>
+        <h2>Edit Test creation</h2>
+      </div>
+      <button class="close-button" aria-label="Close">×</button>
+    </header>
+
+    <div class="tab-row">
+      <button class="tab active">Chapter Wise</button>
+      <button class="tab">PYQ</button>
+      <button class="tab">Mock Test</button>
+    </div>
+
+    <form class="edit-form">
+      <div class="grid-two">
+        <label>
+          <span>Subject</span>
+          <div class="select-field">Choose from Drop-down</div>
+        </label>
+        <label>
+          <span>Name of Test</span>
+          <input type="text" placeholder="Enter name of Test" />
+        </label>
+      </div>
+
+      <div class="grid-two">
+        <label>
+          <span>Topic</span>
+          <div class="select-field">Choose from Drop-down</div>
+        </label>
+        <label>
+          <span>Sub Topic</span>
+          <div class="select-field">Choose from Drop-down</div>
+        </label>
+      </div>
+
+      <div class="grid-two">
+        <label>
+          <span>Duration (Minutes)</span>
+          <input type="text" placeholder="Enter the time" />
+        </label>
+        <div class="difficulty-block">
+          <span>Test Difficulty Level</span>
+          <div class="radio-row">
+            <label><input type="radio" name="difficulty" checked /> Easy</label>
+            <label><input type="radio" name="difficulty" /> Medium</label>
+            <label><input type="radio" name="difficulty" /> Difficult</label>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-title">Marking Scheme:</div>
+      <div class="grid-four">
+        <label>
+          <span>Wrong Answer</span>
+          <input type="text" value="-1" />
+        </label>
+        <label>
+          <span>Unattempted</span>
+          <input type="text" value="+0" />
+        </label>
+        <label>
+          <span>Correct Answer</span>
+          <input type="text" value="+5" />
+        </label>
+        <label>
+          <span>No of Questions</span>
+          <input type="text" placeholder="Ex:250 Marks" />
+        </label>
+      </div>
+
+      <div class="grid-two last-row">
+        <label>
+          <span>Total Marks</span>
+          <input type="text" placeholder="Ex:250 Marks" />
+        </label>
+      </div>
+
+      <div class="button-row">
+        <button type="button" class="cancel">Cancel</button>
+        <button type="button" class="save">Save</button>
+      </div>
+    </form>
+  </div>
+</div>

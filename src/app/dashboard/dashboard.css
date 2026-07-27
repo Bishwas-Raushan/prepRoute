@@ -1,0 +1,273 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  background: #f4f7ff;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #111827;
+}
+
+.dashboard-shell {
+  display: flex;
+  gap: 24px;
+  min-height: 100vh;
+  padding: 32px;
+}
+
+.sidebar {
+  width: 240px;
+  background: white;
+  border-radius: 28px;
+  padding: 28px 24px;
+  box-shadow: 0 24px 48px rgba(15, 23, 42, 0.08);
+}
+
+.brand-bar {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.brand-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  background: #3c5ce3;
+  color: white;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+
+.brand-name {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.brand-note {
+  color: #6b7280;
+  font-size: 0.88rem;
+}
+
+.menu {
+  display: grid;
+  gap: 12px;
+}
+
+.menu-item {
+  display: block;
+  padding: 12px 16px;
+  border-radius: 16px;
+  text-decoration: none;
+  color: #475569;
+  font-weight: 600;
+}
+
+.menu-item.active {
+  background: #eef2ff;
+  color: #3c5ce3;
+}
+
+.dashboard-content {
+  flex: 1;
+}
+
+.header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.breadcrumb {
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+.profile-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.icon-button {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: none;
+  background: #eef2ff;
+  cursor: pointer;
+}
+
+.profile-chip {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  border-radius: 999px;
+  padding: 10px 14px;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.05);
+}
+
+.profile-pic {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #3c5ce3;
+  color: white;
+  font-weight: 700;
+}
+
+.profile-name {
+  font-weight: 700;
+}
+
+.profile-role {
+  color: #64748b;
+  font-size: 0.88rem;
+}
+
+.panel-card {
+  background: white;
+  border-radius: 32px;
+  padding: 32px;
+  box-shadow: 0 24px 48px rgba(15, 23, 42, 0.08);
+}
+
+.navigation-pill-group {
+  display: inline-flex;
+  gap: 12px;
+  margin-bottom: 32px;
+  background: #f8fafc;
+  padding: 8px;
+  border-radius: 999px;
+}
+
+.pill {
+  border: none;
+  background: transparent;
+  padding: 10px 20px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 700;
+  color: #64748b;
+}
+
+.pill.active {
+  background: #eef2ff;
+  color: #3c5ce3;
+}
+
+.test-form {
+  display: grid;
+  gap: 24px;
+}
+
+.field-grid {
+  display: grid;
+  gap: 24px;
+}
+
+.field-grid.two-columns {
+  grid-template-columns: 1fr 1fr;
+}
+
+.field-grid.four-columns {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+label {
+  display: grid;
+  gap: 10px;
+  font-size: 0.92rem;
+  color: #475569;
+}
+
+.field-label {
+  display: block;
+  margin-bottom: 10px;
+  color: #475569;
+  font-size: 0.92rem;
+}
+
+.select-input,
+input {
+  min-height: 52px;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  padding: 14px 16px;
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+input {
+  background: white;
+  color: #0f172a;
+}
+
+.radio-row {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.radio-row label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #475569;
+  font-weight: 600;
+}
+
+.radio-row input {
+  width: 16px;
+  height: 16px;
+}
+
+.button-row {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+button.secondary,
+button.primary {
+  min-width: 120px;
+  min-height: 52px;
+  border-radius: 16px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: #eef2ff;
+  color: #3c5ce3;
+}
+
+button.primary {
+  background: #3c5ce3;
+  color: white;
+}
+
+@media (max-width: 1080px) {
+  .dashboard-shell {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .field-grid.two-columns,
+.field-grid.four-columns {
+    grid-template-columns: 1fr;
+  }
+}

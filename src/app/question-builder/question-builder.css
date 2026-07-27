@@ -1,0 +1,117 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  padding: 32px;
+  background: #f4f7ff;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #111827;
+}
+
+.question-shell {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.question-header {
+  margin-bottom: 24px;
+}
+
+.question-header h2 {
+  margin: 0 0 8px;
+}
+
+.question-form {
+  background: white;
+  padding: 28px;
+  border-radius: 28px;
+  box-shadow: 0 24px 48px rgba(15, 23, 42, 0.08);
+  display: grid;
+  gap: 20px;
+}
+
+label {
+  display: grid;
+  gap: 10px;
+  font-weight: 600;
+  color: #475569;
+}
+
+textarea,
+input {
+  width: 100%;
+  min-height: 52px;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  padding: 14px 16px;
+  background: #f8fafc;
+  font-size: 1rem;
+  color: #111827;
+}
+
+textarea {
+  min-height: 120px;
+}
+
+.options-row {
+  display: grid;
+  gap: 12px;
+}
+
+.correct-radio {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+}
+
+button.secondary,
+button.primary {
+  border: none;
+  border-radius: 16px;
+  min-height: 52px;
+  min-width: 140px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: #eef2ff;
+  color: #3c5ce3;
+}
+
+button.primary {
+  background: #3c5ce3;
+  color: white;
+}
+
+.question-list {
+  margin-top: 28px;
+}
+
+.question-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 24px;
+  padding: 22px;
+  margin-bottom: 16px;
+}
+
+.question-label {
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.question-card ul {
+  padding-left: 20px;
+  margin: 12px 0 0;
+}
+
+.question-card li {
+  margin-bottom: 8px;
+}
